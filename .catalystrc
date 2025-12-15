@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "7447000000020001",
+      "name": "jobfair",
+      "domain": {
+        "id": "50030516026",
+        "name": "jobfair-60033870468.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60033870468",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
